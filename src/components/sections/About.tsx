@@ -41,7 +41,7 @@ export default function About() {
             ABOUT
           </p>
           <h2 className="text-4xl sm:text-5xl lg:text-5xl font-semibold tracking-[-0.03em] leading-tight text-slate-900 max-w-7xl">
-            I build frontend experiences that are clean, intuitive, and reliable.
+            Building modern web applications.
           </h2>
         </motion.div>
 
@@ -54,15 +54,15 @@ export default function About() {
           className="mt-8 max-w-7xl space-y-6 text-base sm:text-lg leading-8 text-slate-600"
         >
           <motion.p variants={fadeUpVariants}>
-            I&apos;m a BCA graduate passionate about building web applications with a strong focus on usability, performance, and maintainable code. I enjoy turning ideas into polished digital experiences that solve real-world problems.
+            I&apos;m passionate about building modern web applications with React.js, Next.js, TypeScript, and Tailwind CSS. I enjoy creating responsive, user-friendly interfaces while writing clean and maintainable code.
           </motion.p>
           
           <motion.p variants={fadeUpVariants}>
-            Recently, I delivered a live corporate website for a Dubai-based client, gaining hands-on experience across the full development lifecycle—from user interface implementation and secure API integration to deployment and post-launch support.
+            I&apos;ve built Spendwise, a full-stack personal expense tracker with authentication, budgeting, and analytics features, and developed a live corporate website for a Dubai-based client. These projects strengthened my skills in frontend development, secure API integration, and deployment.
           </motion.p>
           
           <motion.p variants={fadeUpVariants}>
-            I&apos;m currently seeking an opportunity where I can contribute to meaningful products, learn from experienced engineers, and continue growing as a Frontend Developer.
+            I&apos;m currently looking for a Frontend Developer opportunity where I can contribute to real-world products, learn from experienced engineers, and continue growing as a developer.
           </motion.p>
 
           {/* Minimalist Divider Line spanning across the layout width */}

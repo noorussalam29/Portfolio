@@ -73,7 +73,7 @@ export default function Hero() {
           <div className="space-y-8 lg:-mt-6">
             <div className="space-y-4">
               <p className="text-lg leading-relaxed text-slate-600 sm:text-xl sm:leading-8">
-                I build fast, user-focused web applications using React, Next.js, TypeScript, and Tailwind CSS. I enjoy transforming UI designs into clean, accessible, and polished web experiences.
+                I build fast, user-focused web applications using React, Next.js, TypeScript, and Tailwind CSS. I focus on building products that are practical, easy to use, and thoughtfully designed.
               </p>
               
               {/* Info Tags */}
